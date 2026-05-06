@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  --skippo-blue: #0057b8;
+  --skippo-blue-light: #e8f0fb;
+  --font-sans: var(--font-geist-sans);
+}
